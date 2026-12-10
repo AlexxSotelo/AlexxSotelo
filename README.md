@@ -26,10 +26,6 @@ Please feel free to clone/fork projects, raise issues and submit PRs if you thin
 <i>Happy Coding!<br> <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"></i> 
 
 </div>
-
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> GitHub Stats</b>
-
 <br>
 <div align="center">
 <img alt="my stats" width="52%" src="https://github-readme-stats.vercel.app/api?username=AlexxSotelo&show_icons=true&theme=neon"/>
