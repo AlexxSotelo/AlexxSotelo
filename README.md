@@ -27,13 +27,6 @@ Please feel free to clone/fork projects, raise issues and submit PRs if you thin
 
 </div>
 <br>
-<div align="center">
-<img alt="my stats" width="52%" src="https://github-readme-stats.vercel.app/api?username=AlexxSotelo&show_icons=true&theme=neon"/>
-<img alt="my stats" width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexxSotelo&theme=neon&layout=compact"/>
-
-</br>
-<br>
-<br>
 
 <i>Random dev joke for you! </i><br>
 <br>
