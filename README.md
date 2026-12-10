@@ -15,7 +15,7 @@
 
 You have finally discovered my Github profile. <br>
 <br>
-Hi, I'm Alexander, a 22-year-old data analyst with strong skills in Python programming and expertise in using libraries like pandas, matplotlib, and Seaborn for data manipulation and visualization. I also have solid experience working with databases, including MySQL, PostgreSQL, and Excel.<br> I'm passionate about turning data into actionable insights and am eager to bring my analytical skills to new challenges. Let's connect! :zap: <br>
+Hi, I'm Alexander, a 24-year-old data scientist with strong skills in Python programming and expertise in using libraries like pandas, matplotlib, Seaborn and Scikit-learn for data manipulation, visualization and machine learning. I also have solid experience working with databases, including MySQL and PostgreSQL.<br> I'm passionate about turning data into actionable insights and am eager to bring my analytical skills to new challenges. Let's connect! :zap: <br>
 <br>
 Please feel free to clone/fork projects, raise issues and submit PRs if you think something could be better. <br>
 :email: <a href="mailto:alexxsotelop@gmail.com"><b>Email</b></a> me! 
