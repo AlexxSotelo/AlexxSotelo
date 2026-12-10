@@ -32,8 +32,8 @@ Please feel free to clone/fork projects, raise issues and submit PRs if you thin
  
 <i>My GitHub stats</i><br>
 <br>
-<img alt="Alex's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=AlexxSotelo&show_icons=true&bg_color=000000&border_color=FFFFFF&title_color=FF1493&icon_color=00FFFF&text_color=FF1493" />
-<img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexxSotelo&layout=compact&bg_color=000000&border_color=FFFFFF&title_color=FF1493&text_color=00FFFF" />
+<img alt="Alex's GitHub stats" src="https://github-readme-stats-dusky-six-46.vercel.app/api?username=AlexxSotelo&show_icons=true&bg_color=000000&border_color=FFFFFF&title_color=FF1493&icon_color=00FFFF&text_color=FF1493" />
+<img alt="Most used languages" src="https://github-readme-stats-dusky-six-46.vercel.app/api/top-langs/?username=AlexxSotelo&layout=compact&bg_color=000000&border_color=FFFFFF&title_color=FF1493&text_color=00FFFF" />
  
 <br>
 <br>
